@@ -2,7 +2,7 @@ const categories = [
   { id: "savory", label: "Savory & Mains" },
   { id: "sauces", label: "Sauces" },
   { id: "desserts", label: "Desserts" },
-  { id: "drinks", label: "Drinks & Snacks" }
+  { id: "drinks", label: "Drinks & Treats" }
 ];
 
 const recipes = [
@@ -13,7 +13,13 @@ const recipes = [
     categoryLabel: "Savory & Mains",
     image: "images/fettuccine.jpg",
     servings: "2 servings",
+    time: "30 mins",
     description: "This surprisingly simple yet delicious recipe is a great way to level up an easy meal.",
+    story: [
+      "Fresh pasta sounds intimidating until you realize it is literally two ingredients: flour and eggs. You do not need a pasta machine or fancy equipment—just a counter, a fork, a rolling pin, and a sharp knife.",
+      "The key is patience during the rest step. Letting the dough sit for 15 minutes relaxes the gluten so it actually rolls out thin instead of snapping back at you."
+    ],
+    notes: "Use plenty of bench flour when folding and slicing so the ribbons don't stick together. Fresh pasta cooks way faster than boxed—taste it around the 2-minute mark.",
     ingredients: [
       "2 large eggs",
       "1 cup all-purpose or 00 flour"
@@ -37,7 +43,13 @@ const recipes = [
     categoryLabel: "Savory & Mains",
     image: "images/ratatouille.jpg",
     servings: "4–6 servings",
+    time: "1 hr 25 mins",
     description: "A colorful, oven-baked twist on classic ratatouille with thinly sliced vegetables layered over a rich roasted pepper and tomato sauce.",
+    story: [
+      "Confit byaldi is the sleek, layered version of ratatouille that takes a little extra slicing up front but pays off massively when it comes out of the oven looking like art.",
+      "Roasting slowly at 325°F keeps the vegetables tender and sweet without turning them mushy, while the blended pepper-and-onion base gives every bite real depth."
+    ],
+    notes: "Try to keep your slices consistent in thickness so everything cooks evenly. It tastes even better the next day after sitting in the fridge overnight.",
     ingredients: [
       "1 red bell pepper, diced",
       "1 zucchini",
@@ -65,7 +77,13 @@ const recipes = [
     categoryLabel: "Savory & Mains",
     image: "images/pizza.jpg",
     servings: "1 pizza (10–12 inches)",
+    time: "55 mins",
     description: "Ever just crave pizza but don't want to buy it? This homemade version tastes even better!",
+    story: [
+      "When you want pizza right now and don't want to wait overnight for a cold-ferment dough, this quick 30-minute rise gets you a crisp bottom and chewy edge from scratch.",
+      "Cranking the oven up to 475°F is what gives the crust that golden color before the cheese burns."
+    ],
+    notes: "If the dough fights back while stretching, let it rest on the counter for 5 minutes and try again.",
     ingredients: [
       "1/2 cup warm water",
       "1 1/2 tsp instant yeast",
@@ -94,7 +112,13 @@ const recipes = [
     categoryLabel: "Sauces",
     image: "images/miso-sauce.jpg",
     servings: "2 servings",
+    time: "10 mins",
     description: "This deliciously creamy sauce is my go-to when I make fresh fettuccine.",
+    story: [
+      "Miso paste is an underrated weeknight shortcut for pasta. It brings instant savory depth without needing to simmer a sauce for hours.",
+      "Whisking it into warm milk with a bit of chili flake and butter turns it velvety in under ten minutes—and it clings ridiculously well to fresh fettuccine."
+    ],
+    notes: "Keep the heat low once the miso goes in so the sauce stays glossy and doesn't split. A splash of starchy pasta water helps tie everything together.",
     ingredients: [
       "1 tablespoon unsalted butter (optional)",
       "Olive oil",
@@ -120,7 +144,13 @@ const recipes = [
     categoryLabel: "Desserts",
     image: "images/creme-brulee.jpg",
     servings: "1–2 servings",
+    time: "1 hr + chill",
     description: "This French creation is perfect when you're craving something sweet and creamy. Despite how complicated it seems, it's rather simple to make—especially with a blowtorch.",
+    story: [
+      "Crème brûlée feels fancy, mostly because of the shatter-crisp caramelized sugar on top. Underneath, it's just four pantry staples baked gently in a water bath.",
+      "To me, the hardest part is merely melting the sugar on top—if you have a blowtorch, it's genuinely effortless."
+    ],
+    notes: "Keep your whisk submerged when mixing the cream so you don't whip air bubbles into the custard. Pull them from the oven while the centers still jiggle slightly.",
     ingredients: [
       "3 egg yolks",
       "1/2 cup heavy whipping cream",
@@ -146,7 +176,13 @@ const recipes = [
     categoryLabel: "Desserts",
     image: "images/tiramisu.jpg",
     servings: "2–4 servings",
+    time: "15 mins + chill",
     description: "A lighter take on classic tiramisu that delivers that sweet, creamy, chocolaty craving while keeping it heart-healthy.",
+    story: [
+      "Have you ever craved something sweet, creamy, a bit chocolaty, and with a nice texture? That's me 24/7.",
+      "Swapping mascarpone for 2% plain Greek yogurt sweetened with maple syrup mimics the classic dessert surprisingly well—and if you freeze it, it turns into an ice-cream-like treat."
+    ],
+    notes: "Dip the ladyfingers quickly (1–2 seconds per side) so they don't get soggy. If you're using granola instead, just spoon the coffee over it.",
     ingredients: [
       "1 3/4 cups plain Greek yogurt (I use 2%)",
       "2–3 tablespoons maple syrup, to taste",
@@ -170,7 +206,13 @@ const recipes = [
     categoryLabel: "Desserts",
     image: "images/lava-cake.jpg",
     servings: "1 cake",
+    time: "20 mins",
     description: "All about that gooey, molten center. Timing is everything here—pull it out right on time so it doesn't turn into a regular cake!",
+    story: [
+      "I'm not a fan of crunchy cookies—I like a soft, gooey core, and chocolate lava cake takes that to the next level.",
+      "I've embarrassingly overcooked mine for my family before (yes, it became a normal chocolate cake), which is why I stress the timing here. I'm usually pretty relaxed on exact measurements, but keep an eye on the oven for this one."
+    ],
+    notes: "Dusting the buttered ramekin with cocoa powder instead of flour keeps the outside deep dark brown with no white patches.",
     ingredients: [
       "30g butter or oil",
       "20g cocoa powder",
@@ -201,7 +243,13 @@ const recipes = [
     categoryLabel: "Desserts",
     image: "images/cookies.jpg",
     servings: "9 large cookies",
+    time: "25 mins",
     description: "Soft on the inside, crunchy on the outside—especially good on a cold day. Bake a little longer if you prefer them crispier.",
+    story: [
+      "Chocolate chip cookies that are soft on the inside and crisp around the edges just hit the right spot—especially on a cold day after being outside.",
+      "You can adjust the softness by tweaking the bake time, though I don't recommend leaving them in too long or they dry out."
+    ],
+    notes: "Letting them sit on the hot baking sheet for 10 minutes after coming out of the oven finishes cooking the centers without making them tough.",
     ingredients: [
       "1/2 cup (1 stick) unsalted butter, softened",
       "1/2 cup light brown sugar, packed",
@@ -227,10 +275,16 @@ const recipes = [
     id: "milk-boba",
     title: "Milk Boba",
     category: "drinks",
-    categoryLabel: "Drinks & Snacks",
+    categoryLabel: "Drinks & Treats",
     image: "images/milk-boba.jpg",
     servings: "1 serving",
+    time: "25 mins",
     description: "Sweet, chewy, homemade boba pearls! Store-bought pearls are soaked in brown sugar syrup for that dark look—here's an easy DIY version to start with.",
+    story: [
+      "You might wonder why homemade boba pearls look lighter than the ones at a shop. Store-bought pearls are soaked in dark brown sugar or caramel syrup for extra color and sweetness.",
+      "I personally don't find it necessary—this simpler version still hits that sweet, chewy craving, and it's a great base to try before leveling up."
+    ],
+    notes: "Rinsing the pearls in cold water right after boiling stops them from sticking together and firms up that chewy texture.",
     ingredients: [
       "1/4 cup brown sugar",
       "1/4 cup hot water",
@@ -253,38 +307,54 @@ const recipes = [
     id: "red-bean-mochi",
     title: "Red Bean Mochi (Rice Paper)",
     category: "drinks",
-    categoryLabel: "Drinks & Snacks",
+    categoryLabel: "Drinks & Treats",
     image: "images/red-bean-mochi.jpg",
     servings: "4–5 pieces",
-    description: "An easier, healthier shortcut to traditional red bean mochi made by wrapping sweet red bean paste inside soft rice paper.",
+    time: "1 hr 15 mins (mostly simmering)",
+    description: "An easier, healthier shortcut to traditional red bean mochi—with homemade sweet red bean filling made from dried red beans wrapped in soft rice paper.",
+    story: [
+      "Mochi is one of my favorite sweets, but it's often expensive to buy. Even after conquering a few difficult dishes, I've never really been able to get traditional mochi dough quite right.",
+      "That led me to this alternative: simmering dried red beans into a sweet, thick filling and wrapping it in softened rice paper. It isn't identical to traditional red bean mochi, but it's easier, healthier, and genuinely delicious."
+    ],
+    notes: "If you soak the dried red beans overnight, they cook much faster. Drain the water well before mashing so the filling holds its shape inside the rice paper.",
     ingredients: [
+      "1/2 cup dried red beans (adzuki beans)",
+      "Water (for soaking and simmering)",
+      "2–3 tablespoons sugar (to taste)",
+      "Pinch of salt",
       "4–5 rice paper sheets",
-      "1/2 cup sweetened red bean paste (anko)",
-      "Warm water (for dipping)"
+      "Warm water (for dipping rice paper)"
     ],
     instructions: [
-      "Scoop about 1–2 tablespoons of sweet red bean paste and shape into small flat squares or rounds.",
+      "Rinse the dried red beans and soak them in water for at least 4 hours (or overnight).",
+      "Drain the soaked beans, place them in a small pot, and cover with fresh water by about 2 inches.",
+      "Bring to a boil, then lower the heat and simmer for 45–60 minutes (adding water if needed) until the beans are very soft and crush easily between your fingers.",
+      "Drain off any excess water, stir in the sugar and a pinch of salt, and mash the beans with a fork until a thick, smooth paste forms. Let cool completely.",
+      "Scoop 1–2 tablespoons of the cooled red bean filling and shape into small flat squares or rounds.",
       "Quickly dip a sheet of rice paper in warm water for a few seconds until pliable, then lay it flat on a plate.",
       "Place the red bean filling in the center and fold the edges of the rice paper tightly over the filling to form a neat parcel.",
-      "Repeat with the remaining sheets and filling.",
-      "Serve immediately while soft and chewy."
+      "Repeat with the remaining sheets and filling. Serve immediately while soft and chewy."
     ]
   }
 ];
 
+const indexView = document.getElementById("index-view");
+const fullPageView = document.getElementById("full-page-view");
 const container = document.getElementById("recipes-container");
 const searchInput = document.getElementById("search-input");
 const filterButtons = document.querySelectorAll(".filter-btn");
-
 const modal = document.getElementById("recipe-modal");
 const modalClose = document.getElementById("modal-close");
+const modalFullPageBtn = document.getElementById("modal-full-page-btn");
+const backToIndexBtn = document.getElementById("back-to-index");
+const logoHome = document.getElementById("logo-home");
 
 let activeFilter = "all";
+let currentRecipe = null;
 
 function renderRecipes() {
   const query = searchInput.value.trim().toLowerCase();
   container.innerHTML = "";
-
   let totalShown = 0;
 
   categories.forEach((cat) => {
@@ -319,14 +389,23 @@ function renderRecipes() {
       const card = document.createElement("article");
       card.className = "recipe-card";
       card.innerHTML = `
-        <img src="${recipe.image}" alt="${recipe.title}" onerror="this.style.display='none'">
-        <div class="card-content">
-          <span class="badge">${recipe.categoryLabel}</span>
-          <h3>${recipe.title}</h3>
-          <p>${recipe.description}</p>
-          <span class="card-meta">View Recipe &rarr;</span>
+        <div class="img-frame">
+          <img src="${recipe.image}" alt="${recipe.title}" onerror="this.style.display='none'">
+        </div>
+        <span class="eyebrow">${recipe.categoryLabel}</span>
+        <h3>${recipe.title}</h3>
+        <p class="card-desc">${recipe.description}</p>
+        <div class="card-actions">
+          <span class="card-link quick-trigger">Quick View</span>
+          <span class="card-link full-trigger">Full Story &rarr;</span>
         </div>
       `;
+
+      card.querySelector(".full-trigger").addEventListener("click", (e) => {
+        e.stopPropagation();
+        openFullPage(recipe);
+      });
+
       card.addEventListener("click", () => openModal(recipe));
       grid.appendChild(card);
     });
@@ -341,6 +420,7 @@ function renderRecipes() {
 }
 
 function openModal(recipe) {
+  currentRecipe = recipe;
   const img = document.getElementById("modal-img");
   img.src = recipe.image;
   img.alt = recipe.title;
@@ -352,11 +432,12 @@ function openModal(recipe) {
   document.getElementById("modal-desc").textContent = recipe.description;
   document.getElementById("modal-servings").textContent = `Makes: ${recipe.servings}`;
 
-  const ingList = document.getElementById("modal-ingredients");
-  ingList.innerHTML = recipe.ingredients.map((i) => `<li>${i}</li>`).join("");
-
-  const instList = document.getElementById("modal-instructions");
-  instList.innerHTML = recipe.instructions.map((step) => `<li>${step}</li>`).join("");
+  document.getElementById("modal-ingredients").innerHTML = recipe.ingredients
+    .map((i) => `<li>${i}</li>`)
+    .join("");
+  document.getElementById("modal-instructions").innerHTML = recipe.instructions
+    .map((step) => `<li>${step}</li>`)
+    .join("");
 
   modal.classList.add("open");
   modal.setAttribute("aria-hidden", "false");
@@ -368,6 +449,71 @@ function closeModal() {
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
 }
+
+function openFullPage(recipe) {
+  closeModal();
+  currentRecipe = recipe;
+
+  document.getElementById("fp-category").textContent = recipe.categoryLabel;
+  document.getElementById("fp-title").textContent = recipe.title;
+  document.getElementById("fp-desc").textContent = recipe.description;
+  document.getElementById("fp-servings").textContent = recipe.servings;
+  document.getElementById("fp-time").textContent = recipe.time;
+  document.getElementById("fp-sheet-servings").textContent = `Makes: ${recipe.servings}`;
+
+  const fpImg = document.getElementById("fp-img");
+  fpImg.src = recipe.image;
+  fpImg.alt = recipe.title;
+  fpImg.style.display = "block";
+  fpImg.onerror = () => (fpImg.style.display = "none");
+
+  document.getElementById("fp-story").innerHTML = recipe.story
+    .map((p) => `<p>${p}</p>`)
+    .join("");
+  document.getElementById("fp-ingredients").innerHTML = recipe.ingredients
+    .map((i) => `<li>${i}</li>`)
+    .join("");
+  document.getElementById("fp-instructions").innerHTML = recipe.instructions
+    .map((step) => `<li>${step}</li>`)
+    .join("");
+
+  const notesWrap = document.getElementById("fp-notes-wrap");
+  if (recipe.notes) {
+    notesWrap.classList.remove("hidden");
+    document.getElementById("fp-notes").textContent = recipe.notes;
+  } else {
+    notesWrap.classList.add("hidden");
+  }
+
+  indexView.classList.add("hidden");
+  fullPageView.classList.remove("hidden");
+  fullPageView.setAttribute("aria-hidden", "false");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function showIndex() {
+  fullPageView.classList.add("hidden");
+  fullPageView.setAttribute("aria-hidden", "true");
+  indexView.classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+modalFullPageBtn.addEventListener("click", () => {
+  if (currentRecipe) openFullPage(currentRecipe);
+});
+
+backToIndexBtn.addEventListener("click", showIndex);
+logoHome.addEventListener("click", (e) => {
+  e.preventDefault();
+  showIndex();
+});
+
+document.querySelectorAll("[data-nav]").forEach((link) => {
+  link.addEventListener("click", () => {
+    if (!indexView.classList.contains("hidden")) return;
+    showIndex();
+  });
+});
 
 filterButtons.forEach((btn) => {
   btn.addEventListener("click", () => {

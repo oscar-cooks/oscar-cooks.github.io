@@ -3,12 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oscar Cooks — Kitchen Journal &amp; Recipes</title>
-  <meta name="description" content="Homemade recipes by Oscar: fresh pasta, sauces, desserts, pizza, and drinks made from scratch.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <title>Oscar Cooks — Recipes</title>
+  <meta name="description" content="Homemade recipes by Oscar: fresh pasta, sauces, desserts, pizza, and drinks.">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -23,22 +20,21 @@
     </div>
   </header>
 
-  <!-- HOME / INDEX VIEW -->
   <div id="index-view">
     <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow">A Personal Kitchen Journal</p>
-        <h1>Simple, intentional cooking from scratch.</h1>
-        <p class="hero-sub">Hand-cut fettuccine, weeknight sauces, late-night desserts, and small experiments—documented as I actually make them.</p>
+      <div class="container">
+        <p class="kicker">Kitchen Journal</p>
+        <h1>Recipes from Scratch</h1>
+        <p class="hero-sub">Simple, tested dishes—click any card for the quick recipe, then open the full story if you want the notes.</p>
         <div class="controls">
-          <div class="filter-tabs">
+          <input type="search" id="search-input" placeholder="Search recipes or ingredients...">
+          <div class="filter-buttons">
             <button class="filter-btn active" data-filter="all">All (10)</button>
             <button class="filter-btn" data-filter="savory">Savory &amp; Mains</button>
             <button class="filter-btn" data-filter="sauces">Sauces</button>
             <button class="filter-btn" data-filter="desserts">Desserts</button>
             <button class="filter-btn" data-filter="drinks">Drinks &amp; Treats</button>
           </div>
-          <input type="search" id="search-input" placeholder="Search recipes or ingredients…">
         </div>
       </div>
     </section>
@@ -46,70 +42,60 @@
     <main class="container" id="recipes-container"></main>
   </div>
 
-  <!-- FULL-PAGE EDITORIAL RECIPE VIEW -->
-  <article id="full-page-view" class="full-page hidden" aria-hidden="true">
+  <article id="full-page-view" class="full-page" style="display: none;">
     <div class="container full-page-inner">
-      <button class="back-link" id="back-to-index">&larr; Back to all recipes</button>
-      <header class="article-header">
-        <p class="eyebrow" id="fp-category"></p>
-        <h1 id="fp-title"></h1>
-        <p class="article-lead" id="fp-desc"></p>
-        <div class="article-meta">
-          <span id="fp-servings"></span>
-          <span>&middot;</span>
-          <span id="fp-time"></span>
-        </div>
-      </header>
+      <button class="text-btn" id="back-to-index">&larr; Back to recipes</button>
+      <p class="kicker" id="fp-category"></p>
+      <h1 id="fp-title"></h1>
+      <p class="lead" id="fp-desc"></p>
+      <p class="meta-line"><span id="fp-servings"></span> &middot; <span id="fp-time"></span></p>
 
-      <figure class="article-figure">
-        <img id="fp-img" src="" alt="">
-      </figure>
+      <img id="fp-img" class="full-photo" src="" alt="">
 
-      <div class="article-story">
-        <h2>About This Recipe</h2>
+      <section class="story-block">
+        <h2>The Story</h2>
         <div id="fp-story"></div>
-      </div>
+      </section>
 
-      <div class="recipe-sheet">
-        <div class="sheet-col">
+      <div class="sheet-grid">
+        <div>
           <h3>Ingredients</h3>
           <p class="servings" id="fp-sheet-servings"></p>
           <ul id="fp-ingredients"></ul>
         </div>
-        <div class="sheet-col">
-          <h3>Method</h3>
+        <div>
+          <h3>Instructions</h3>
           <ol id="fp-instructions"></ol>
         </div>
       </div>
 
-      <div class="article-notes" id="fp-notes-wrap">
-        <h3>Kitchen Notes</h3>
+      <section class="story-block" id="fp-notes-wrap">
+        <h3>Notes</h3>
         <p id="fp-notes"></p>
-      </div>
+      </section>
     </div>
   </article>
 
-  <!-- QUICK-VIEW MODAL -->
   <div class="modal-overlay" id="recipe-modal" aria-hidden="true">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button class="modal-close" id="modal-close" aria-label="Close recipe">&times;</button>
-      <div class="modal-top">
+      <div class="modal-hero">
         <img id="modal-img" src="" alt="">
-        <div class="modal-intro">
-          <p class="eyebrow" id="modal-category"></p>
+        <div class="modal-meta">
+          <p class="kicker" id="modal-category"></p>
           <h2 id="modal-title"></h2>
           <p id="modal-desc"></p>
-          <button class="btn-editorial" id="modal-full-page-btn">Read Full Story &amp; Recipe &rarr;</button>
+          <button class="full-btn" id="modal-full-btn">See Full Recipe &amp; Story &rarr;</button>
         </div>
       </div>
       <div class="modal-body">
-        <div class="modal-section">
+        <div>
           <h3>Ingredients</h3>
           <p class="servings" id="modal-servings"></p>
           <ul id="modal-ingredients"></ul>
         </div>
-        <div class="modal-section">
-          <h3>Method</h3>
+        <div>
+          <h3>Instructions</h3>
           <ol id="modal-instructions"></ol>
         </div>
       </div>
@@ -118,10 +104,10 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Oscar Cooks &middot; Built by hand with HTML, CSS &amp; JS</p>
+      <p>&copy; 2026 Oscar Cooks</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

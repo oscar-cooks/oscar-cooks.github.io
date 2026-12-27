@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oscar Cooks — Recipes & Cooking Blog</title>
+  <meta name="description" content="Homemade recipes by Oscar: fresh pasta, sauces, desserts, pizza, and drinks made from scratch.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Oscar Cooks</a>
+      <nav class="nav-links">
+        <a href="#savory">Savory</a>
+        <a href="#sauces">Sauces</a>
+        <a href="#desserts">Desserts</a>
+        <a href="#drinks">Drinks &amp; Treats</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Simple, Delicious Recipes from Scratch</h1>
+      <p>From hand-cut fettuccine to quick desserts and boba—tested in my kitchen and kept approachable.</p>
+      <div class="controls">
+        <input type="search" id="search-input" placeholder="Search recipes or ingredients...">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All (10)</button>
+          <button class="filter-btn" data-filter="savory">Savory &amp; Mains</button>
+          <button class="filter-btn" data-filter="sauces">Sauces</button>
+          <button class="filter-btn" data-filter="desserts">Desserts</button>
+          <button class="filter-btn" data-filter="drinks">Drinks &amp; Snacks</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container" id="recipes-container">
+    <!-- Recipe sections are rendered cleanly by script.js -->
+  </main>
+
+  <div class="modal-overlay" id="recipe-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close recipe">&times;</button>
+      <div class="modal-hero">
+        <img id="modal-img" src="" alt="">
+        <div>
+          <span class="badge" id="modal-category"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-desc"></p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3>Ingredients</h3>
+          <p class="servings" id="modal-servings"></p>
+          <ul id="modal-ingredients"></ul>
+        </div>
+        <div class="modal-section">
+          <h3>Instructions</h3>
+          <ol id="modal-instructions"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Oscar Cooks &middot; Built with pure HTML, CSS &amp; JS on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
